@@ -1,0 +1,17 @@
+# Dossier des dépendances
+node_modules/
+
+# Fichier d'environnement (secrets)
+.env
+
+# Fichiers de logs
+*.log
+npm-debug.log*
+
+# Dossier de build (le cas échéant)
+dist/
+build/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
